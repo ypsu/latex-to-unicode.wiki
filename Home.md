@@ -17,5 +17,5 @@ For example in Gnome you could do this in the keyboard settings:
 
 ![Gnome settings screenshot](https://github.com/ypsu/latex-to-unicode/raw/master/screenshots/gnome-settings.png)
 
-The application currently works only on Linux. It uses python 3, python's tkinter
-library, xclip and xdotool utilities.
+The application currently works only on Linux. It uses python 3.2, python's tkinter
+library, xclip and xdotool utilities. You can start the gui on Windows/Mac though as it is cross-platform but auto-pasting isn't supported yet.

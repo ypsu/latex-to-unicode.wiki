@@ -19,3 +19,9 @@ For example in Gnome you could do this in the keyboard settings:
 
 The application currently works only on Linux. It uses python 3.2, python's tkinter
 library, xclip and xdotool utilities. You can start the gui on Windows/Mac though as it is cross-platform but auto-pasting isn't supported yet.
+
+# Related work
+
+phillipberndt has created a version which works with python 2.7: [https://github.com/phillipberndt/latex-to-unicode](https://github.com/phillipberndt/latex-to-unicode)
+
+vikhyat was kind enough to put up a similar application on his server for online use: [http://vikhyat.net/stuff/latex_to_unicode/](http://vikhyat.net/stuff/latex_to_unicode/)

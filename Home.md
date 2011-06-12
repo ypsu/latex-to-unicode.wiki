@@ -14,6 +14,14 @@ for digits and the +, - and = signs.
 
 ![Screenshot 2](https://github.com/ypsu/latex-to-unicode/raw/master/screenshots/shot2.png)
 
+Here are several examples which demonstrate what is supported (this is all unicode, no markup):
+
+"α² ⋅ α²⁺³ ≡ α⁷": "\alpha^2 \cdot \alpha^{2+3} \equiv \alpha^7"
+
+"𝐴 ∈ ℝⁿˣⁿ, 𝐯 ∈ ℝⁿ, 𝑎 ∈ ℝ: 𝐴𝐯 = 𝑎𝐯": "\itA \in \bbR^{nxn}, \bfv \in \bbR^n, \ita \in \bbR: \itA\bfv = \ita\bfv"
+
+"𝐛𝐨𝐥𝐝𝐟𝐚𝐜𝐞 𝑖𝑡𝑎𝑙𝑖𝑐 𝕓𝕝𝕒𝕔𝕜𝕓𝕠𝕒𝕣𝕕 𝓬𝓪𝓵𝓵𝓲𝓰𝓻𝓪𝓹𝓱𝓲𝓬 𝔣𝔯𝔞𝔨𝔱𝔲𝔯": "\bf{boldface} \it{italic} \bb{blackboard} \cal{calligraphic} \frak{fraktur}"
+
 ## Usage
 
 You should bind the application to a hotkey to be able to easily use.

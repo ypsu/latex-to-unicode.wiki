@@ -1,3 +1,5 @@
+## Features
+
 If you know the latex code of a character which you want in unicode, 
 just enter the its code and then press enter. The unicode character
 is then copied to the clipboard and then automatically pasted to
@@ -11,6 +13,8 @@ and superscripts and subscripts. Super and subscripts are supported only
 for digits and the +, - and = signs.
 
 ![Screenshot 2](https://github.com/ypsu/latex-to-unicode/raw/master/screenshots/shot2.png)
+
+## Usage
 
 You should bind the application to a hotkey to be able to easily use.
 For example in Gnome you could do this in the keyboard settings:

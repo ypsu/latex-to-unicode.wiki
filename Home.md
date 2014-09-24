@@ -48,3 +48,5 @@ Jos van den Oever - his unilatex.vim served as a base for the latex <-> unicode 
 ## Related work
 
 vikhyat was kind enough to put up a similar application on his server for online use: [http://vikhyat.net/stuff/latex_to_unicode/](http://vikhyat.net/stuff/latex_to_unicode/)
+
+jmeas ported it to node: [https://github.com/jmeas/latex-to-unicode.js](https://github.com/jmeas/latex-to-unicode.js)

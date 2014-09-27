@@ -5,14 +5,14 @@ just enter the its code and then press enter. The unicode character
 is then copied to the clipboard and then automatically pasted to
 last focused application (e.g. chat window).
 
-![Screenshot 1](images/shot1.png)
+![Screenshot 1](https://raw.githubusercontent.com/wiki/ypsu/latex-to-unicode/images/shot1.png)
 
 If there is no such code found, the advanced converter turns on.
 The advanced converter supports the latex characters prefixed by a '\'
 and superscripts and subscripts. Super and subscripts are supported only
 for digits and the +, - and = signs.
 
-![Screenshot 2](images/shot2.png)
+![Screenshot 2](https://raw.githubusercontent.com/wiki/ypsu/latex-to-unicode/images/shot2.png)
 
 Here are several examples which demonstrate what is supported (this is all unicode, no markup):
 
@@ -33,7 +33,7 @@ There is a special syntax when you want the whole text in special format. The te
 You should bind the application to a hotkey to be able to easily use.
 For example in Gnome you could do this in the keyboard settings:
 
-![Gnome settings screenshot](images/gnome-settings.png)
+![Gnome settings screenshot](https://raw.githubusercontent.com/wiki/ypsu/latex-to-unicode/images/gnome-settings.png)
 
 The application currently works only on Linux. It uses python, python's tkinter
 library or GTK depending which is available, xclip and xdotool utilities. You can start the gui on Windows/Mac though as it is cross-platform but auto-pasting isn't supported yet.

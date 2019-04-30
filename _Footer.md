@@ -1,0 +1,1 @@
+@kbauer write a similar script with AutoHotKey: https://gist.github.com/kbauer/e8fee6514d124d5961f51fd7ba571bfd. You don't need to have a new window, but it only works in Windows.
